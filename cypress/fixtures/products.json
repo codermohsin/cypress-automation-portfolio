@@ -1,0 +1,17 @@
+{
+  "searchTerms": {
+    "valid": "dress",
+    "invalid": "xyzabc123nonexistent"
+  },
+  "categories": {
+    "women": "Women",
+    "men": "Men",
+    "kids": "Kids"
+  },
+  "contactForm": {
+    "name": "Test User",
+    "email": "test@example.com",
+    "subject": "Portfolio Test - Contact Form",
+    "message": "This is an automated test message for portfolio demonstration purposes."
+  }
+}

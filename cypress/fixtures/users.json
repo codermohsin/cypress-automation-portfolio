@@ -1,0 +1,29 @@
+{
+  "validUser": {
+    "name": "Mohsin Test",
+    "email": "mohsin_valid@testmail.com",
+    "password": "Test@1234"
+  },
+  "invalidUser": {
+    "email": "nonexistent@testmail.com",
+    "password": "WrongPassword123"
+  },
+  "newUser": {
+    "title": "Mr",
+    "name": "John Tester",
+    "password": "Tester@2024",
+    "dayOfBirth": "15",
+    "monthOfBirth": "August",
+    "yearOfBirth": "1995",
+    "firstName": "John",
+    "lastName": "Tester",
+    "company": "QA Solutions",
+    "address1": "123 Test Street",
+    "address2": "Apt 4B",
+    "country": "United States",
+    "state": "California",
+    "city": "San Francisco",
+    "zipcode": "94101",
+    "mobileNumber": "1234567890"
+  }
+}
